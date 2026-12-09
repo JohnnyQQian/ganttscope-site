@@ -1,0 +1,60 @@
+# Publishes the exact source code of the copyleft components GanttScope ships (MPXJ, LGPL 2.1; the
+# OpenJDK class library in IKVM, GPL 2 with the Classpath Exception) as assets of a release in this
+# repository, for the /source/ page. Run it again (Actions > Sources > Run workflow) when the app
+# moves to new MPXJ or IKVM versions, then update source/index.html with the printed checksums.
+name: Sources
+
+on:
+  workflow_dispatch:
+    inputs:
+      mpxj:
+        description: MPXJ version (the MPXJ.Net package version)
+        required: true
+      ikvm:
+        description: IKVM version
+        required: true
+  push:
+    branches: [tools/sources]
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      MPXJ: ${{ inputs.mpxj || '16.11.0' }}
+      IKVM: ${{ inputs.ikvm || '8.15.0' }}
+    steps:
+      - name: Download the sources
+        run: |
+          set -euo pipefail
+          jdk=$(gh api "repos/ikvmnet/ikvm/contents/ext/openjdk?ref=$IKVM" --jq .sha)
+          echo "JDK=$jdk" >> "$GITHUB_ENV"
+          mkdir out && cd out
+          curl -fsSL --retry 5 -o "mpxj-$MPXJ-source.tar.gz" "https://codeload.github.com/joniles/mpxj/tar.gz/refs/tags/v$MPXJ"
+          curl -fsSL --retry 5 -o "ikvm-$IKVM-source.tar.gz" "https://codeload.github.com/ikvmnet/ikvm/tar.gz/refs/tags/$IKVM"
+          curl -fsSL --retry 5 -o "openjdk-for-ikvm-$IKVM-source.tar.gz" "https://codeload.github.com/ikvmnet/jdk8u/tar.gz/$jdk"
+          for f in *.tar.gz; do tar -tzf "$f" > /dev/null; done
+          sha256sum *.tar.gz | tee SHA256SUMS
+          ls -l
+      - name: Publish them as a release
+        run: |
+          set -euo pipefail
+          tag="sources-mpxj-$MPXJ-ikvm-$IKVM"
+          {
+            echo "Complete source code of the open-source components in GanttScope that require it:"
+            echo
+            echo "- MPXJ $MPXJ (GNU LGPL 2.1 or later), from https://github.com/joniles/mpxj tag v$MPXJ"
+            echo "- IKVM $IKVM (zlib-style licence; includes GPL 2 + Classpath Exception parts), from https://github.com/ikvmnet/ikvm tag $IKVM"
+            echo "- The OpenJDK 8 class library IKVM $IKVM is built from (GNU GPL 2 with the Classpath Exception), from https://github.com/ikvmnet/jdk8u commit $JDK"
+            echo
+            echo "SHA-256:"
+            echo '```'
+            cat out/SHA256SUMS
+            echo '```'
+          } > notes.md
+          gh release delete "$tag" --repo "$GITHUB_REPOSITORY" --yes --cleanup-tag 2>/dev/null || true
+          gh release create "$tag" out/*.tar.gz out/SHA256SUMS --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "Open-source code: MPXJ $MPXJ, IKVM $IKVM" --notes-file notes.md --latest=false
