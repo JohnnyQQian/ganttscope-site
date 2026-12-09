@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open-source code — GanttScope Schedule Viewer</title>
+  <meta name="description" content="Source code of the open-source components included in GanttScope Schedule Viewer.">
+  <link rel="canonical" href="https://www.ganttscope.com/source/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/img/ganttscope-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="GanttScope Schedule Viewer, home">
+      <img src="/assets/img/ganttscope-lockup-light.svg" alt="GanttScope Schedule Viewer" width="172" height="34">
+    </a>
+    <nav aria-label="Site">
+      <a href="/#overview">Overview</a>
+      <a href="/#features">Features</a>
+      <a href="/#print">Print &amp; PDF</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/support/">Support</a>
+    </nav>
+    <div class="cta"><a class="button small" href="/#download">Get GanttScope</a></div>
+  </div>
+</header>
+
+<main class="page">
+  <h1>Open-source code</h1>
+  <p class="updated">GanttScope Schedule Viewer · last updated 9 December 2026</p>
+
+  <p>GanttScope is built with open-source components. Each is licensed to you under its own licence; the full list,
+    with every licence text, is in the app in the <strong>⋯</strong> (More) menu, under <strong>About GanttScope › Open-source licences</strong>.</p>
+  <p>Two of those licences require the source code to be available, and it is here for the exact versions GanttScope
+    includes. GanttScope uses them without changes.</p>
+
+  <table>
+    <thead><tr><th>Component</th><th>Licence</th><th>Source code</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><strong>MPXJ</strong><br>16.11.0</td>
+        <td>GNU Lesser General Public License 2.1 or later</td>
+        <td><a href="https://github.com/JohnnyQQian/ganttscope-site/releases/download/sources-mpxj-16.11.0-ikvm-8.15.0/mpxj-16.11.0-source.tar.gz">mpxj-16.11.0-source.tar.gz</a> (32 MB)<br>From <a href="https://github.com/joniles/mpxj/tree/v16.11.0">joniles/mpxj, tag v16.11.0</a></td>
+      </tr>
+      <tr><td colspan="3" class="hash">SHA-256 f33e794910dbe844869fa6f5689d3b32efe384cd6f6de6e14f3f4745ca75e1be</td></tr>
+      <tr>
+        <td><strong>IKVM</strong><br>8.15.0</td>
+        <td>zlib-style licence; parts GNU GPL 2 with the Classpath Exception</td>
+        <td><a href="https://github.com/JohnnyQQian/ganttscope-site/releases/download/sources-mpxj-16.11.0-ikvm-8.15.0/ikvm-8.15.0-source.tar.gz">ikvm-8.15.0-source.tar.gz</a> (2.8 MB)<br>From <a href="https://github.com/ikvmnet/ikvm/tree/8.15.0">ikvmnet/ikvm, tag 8.15.0</a></td>
+      </tr>
+      <tr><td colspan="3" class="hash">SHA-256 d507d44dbb31d4df951ceee502799fc580bcc7e0f8af2d15f53d90e944dd6281</td></tr>
+      <tr>
+        <td><strong>OpenJDK 8 class library, as built into IKVM 8.15.0</strong><br>jdk8u 336276d</td>
+        <td>GNU General Public License 2 with the Classpath Exception</td>
+        <td><a href="https://github.com/JohnnyQQian/ganttscope-site/releases/download/sources-mpxj-16.11.0-ikvm-8.15.0/openjdk-for-ikvm-8.15.0-source.tar.gz">openjdk-for-ikvm-8.15.0-source.tar.gz</a> (93 MB)<br>From <a href="https://github.com/ikvmnet/jdk8u/tree/336276d5af26a2f41055899fa1e62d527482edad">ikvmnet/jdk8u, commit 336276d</a></td>
+      </tr>
+      <tr><td colspan="3" class="hash">SHA-256 e8e0df0507c6305f30fec82bebd86044f68ae44a94e0d5a0e833d3ec24bfa4d6</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Your rights</h2>
+  <p>Nothing in GanttScope's <a href="/terms/">licence terms</a> limits your rights under these licences. You may
+    modify these components for your own use and reverse-engineer GanttScope to debug such modifications.</p>
+  <p>MPXJ is included as separate library files (<code>MPXJ.Net.dll</code>, <code>mpxj.dll</code>) that can be
+    replaced with another compatible build. A Microsoft Store installation is sealed and its files cannot be
+    changed, so a build of GanttScope that is not packaged, in which the files can be replaced, is available on
+    request.</p>
+
+  <h2>Written offer</h2>
+  <p>For at least three years after you obtain GanttScope, we will send you the source code listed above on request
+    to <a href="mailto:support@ganttscope.com">support@ganttscope.com</a>, for no more than our cost of sending it.</p>
+
+  <p>All other components are under permissive licences (such as MIT and Apache 2.0), whose texts ship with the
+    app.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="brand">
+        <img src="/assets/img/ganttscope-lockup-light.svg" alt="GanttScope Schedule Viewer" width="172" height="34">
+        <p>A fast, private viewer for Primavera P6 and Microsoft Project schedules.</p>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <ul>
+          <li><a href="/#features">Features</a></li>
+          <li><a href="/#print">Print &amp; PDF</a></li>
+          <li><a href="/#pricing">Pricing</a></li>
+          <li><a href="/#download">Get GanttScope</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Help</h2>
+        <ul>
+          <li><a href="/support/">Support</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+          <li><a href="mailto:support@ganttscope.com">support@ganttscope.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="/privacy/">Privacy policy</a></li>
+          <li><a href="/terms/">Licence terms</a></li>
+          <li><a href="/source/">Open-source code</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal">© 2026 GanttScope. Primavera and Oracle are trademarks of Oracle and/or its affiliates.
+      Microsoft and Microsoft Project are trademarks of the Microsoft group of companies. GanttScope is independent and
+      not affiliated with, endorsed or sponsored by Oracle or Microsoft.</p>
+  </div>
+</footer>
+
+</body>
+</html>

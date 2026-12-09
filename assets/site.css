@@ -290,3 +290,11 @@ footer .legal { font-size: 0.8rem; line-height: 1.55; color: var(--muted); margi
 
 /* Section labels win over the paragraph styles of whatever block they sit in. */
 .sec p.eyebrow { margin: 0 0 14px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--blue); }
+
+/* Plain pages: lists and the source-code table (terms, source). */
+.page ul { padding-left: 1.3em; margin: 0 0 1em; }
+.page li { margin-bottom: 0.35em; }
+.page table { width: 100%; border-collapse: collapse; margin: 1em 0 1.6em; font-size: 0.95rem; }
+.page th, .page td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--rule); }
+.page th { font-weight: 600; }
+.page td.hash { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.78rem; word-break: break-all; color: var(--muted); }
