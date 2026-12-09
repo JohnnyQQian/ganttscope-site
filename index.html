@@ -9,7 +9,8 @@
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/assets/img/ganttscope-icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <meta name="theme-color" content="#2f6bea">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.ganttscope.com/">
   <meta property="og:title" content="GanttScope Schedule Viewer">
@@ -41,18 +42,17 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/" aria-label="GanttScope Schedule Viewer, home">
-      <picture>
-        <source srcset="/assets/img/ganttscope-lockup-dark.svg" media="(prefers-color-scheme: dark)">
-        <img src="/assets/img/ganttscope-lockup-light.svg" alt="GanttScope Schedule Viewer" width="202" height="40">
-      </picture>
+      <img src="/assets/img/ganttscope-lockup-light.svg" alt="GanttScope Schedule Viewer" width="172" height="34">
     </a>
-    <nav>
-      <a href="#features">Features</a>
-      <a href="#print">Print &amp; PDF</a>
-      <a href="#pricing">Pricing</a>
+    <nav aria-label="Site">
+      <a href="/#overview">Overview</a>
+      <a href="/#features">Features</a>
+      <a href="/#print">Print &amp; PDF</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#faq">FAQ</a>
       <a href="/support/">Support</a>
-      <a class="button small" href="#get">Get GanttScope</a>
     </nav>
+    <div class="cta"><a class="button small" href="/#download">Get GanttScope</a></div>
   </div>
 </header>
 
@@ -60,178 +60,290 @@
 
   <section class="hero">
     <div class="wrap">
-      <h1>Open Primavera P6 and Microsoft Project schedules. No licence needed.</h1>
-      <p class="lead">GanttScope is a fast, private schedule viewer for Windows. Read any .xer or .mpp file the way its
-        planner laid it out, with the Gantt chart, logic and float. Viewing is free.</p>
-      <div class="ctas" id="get">
-        <!-- When the app is live in the Microsoft Store, replace this with the Store link (see README.md). -->
-        <span class="button" aria-disabled="true">Coming soon to the Microsoft Store</span>
-        <span class="button ghost" aria-disabled="true">Mac: coming soon</span>
+      <div class="hero-grid">
+        <div>
+          <div class="badge">
+            <img src="/assets/img/ganttscope-icon.svg" alt="" width="48" height="48">
+            <div><b>GanttScope Schedule Viewer</b><span>Fast, private, free to view</span></div>
+          </div>
+          <h1>Open Primavera P6 and Microsoft Project schedules. <span class="accent">No licence needed.</span></h1>
+          <p class="lead">Read .xer, .mpp and XML schedules the way their planner laid them out, with the Gantt chart,
+            logic and float. Viewing is free.</p>
+          <div class="ctas" id="get">
+            <!-- When the app is live in the Microsoft Store, replace this with the Store link (see README.md). -->
+            <span class="button" aria-disabled="true">Coming soon to the Microsoft Store</span>
+            <a class="arrow-link" href="#overview">See what it does</a>
+          </div>
+          <p class="req">For Windows 10 (version 1809 or later) and Windows 11. Mac version coming soon.</p>
+        </div>
+        <figure class="hero-shot">
+          <img src="/assets/img/p6-light.png" width="1440" height="900"
+               alt="GanttScope showing a Primavera P6 schedule: activity table, Gantt chart with relationship lines, and the selected activity's predecessors and successors">
+        </figure>
       </div>
-      <p class="small muted">For Windows 10 (version 1809 or later) and Windows 11.</p>
-      <ul class="formats" aria-label="Supported files">
-        <li>Primavera P6 .xer</li>
-        <li>P6 XML</li>
-        <li>Microsoft Project .mpp</li>
-        <li>Project XML</li>
-      </ul>
-      <div class="shot">
-        <img src="/assets/img/p6-light.png" width="1440" height="900"
-             alt="GanttScope showing a Primavera P6 schedule: activity table, Gantt chart with relationship lines, and the selected activity's predecessors and successors">
+
+      <div class="trust">
+        <div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="M10.7 12.3L20 3M16.5 6.5l3 3M14 9l2 2"/></svg>
+          No P6 or Project licence needed
+        </div>
+        <div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3.5" width="20" height="13.5" rx="1.5"/><path d="M8 21h8M12 17v4"/><rect x="9" y="9.5" width="6" height="4.5" rx="0.6"/><path d="M10.3 9.5V8a1.7 1.7 0 013.4 0v1.5"/></svg>
+          Your files stay on your PC
+        </div>
+        <div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.2 3.6-6.5 8-6.5s8 2.3 8 6.5"/></svg>
+          No account, nothing to sign up for
+        </div>
+        <div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12.2V3.5h8.7l9.3 9.3-8.7 8.7z"/><circle cx="7.6" cy="8" r="1.5"/></svg>
+          Free to view. One-time unlock, no subscription
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="soft" id="features">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>Everything you need to read a schedule</h2>
-        <p>Made for the people who receive schedules: owners, contractors, consultants and site teams.</p>
+
+  <section class="sec" id="overview">
+    <div class="wrap whatis">
+      <div class="intro">
+        <p class="eyebrow">Overview</p>
+        <h2>What is GanttScope?</h2>
+        <p>A fast, read-only viewer for Primavera P6 and Microsoft Project schedules, made for the people who
+          receive them: owners, contractors, consultants and site teams.</p>
+        <ul class="lead-list">
+          <li><b>Read</b> a schedule the way its planner laid it out, in P6's or Project's own terms</li>
+          <li><b>Follow</b> the logic through predecessors, successors and the longest path</li>
+          <li><b>Print</b> vector PDFs, from letter size to wall plots</li>
+        </ul>
+        <p class="sysreq"><b>System requirements:</b> Windows 10 (version 1809 or later) and Windows 11.</p>
       </div>
-      <div class="grid">
-        <div class="card">
+      <div class="feature-grid">
+        <article>
           <h3>The layout planners know</h3>
           <p>P6 files show Activity IDs, original durations, actual dates marked "A" and total float. Project files
             show task IDs, "5 days" durations and your regional date format.</p>
-        </div>
-        <div class="card">
+        </article>
+        <article>
           <h3>Follow the logic</h3>
           <p>Relationship lines in the chart, and each activity's predecessors and successors with the driving ones
             marked. Double-click to walk the path.</p>
-        </div>
-        <div class="card">
+        </article>
+        <article>
           <h3>Find what matters</h3>
-          <p>Quick filters for critical work, incomplete work, the next three weeks, slipping against baseline,
-            and milestones. Find any activity by ID or name.</p>
-        </div>
-        <div class="card">
+          <p>Quick filters for critical work, incomplete work, the next three weeks, slipping against baseline, and
+            milestones. Find any activity by ID or name.</p>
+        </article>
+        <article>
           <h3>Outline at any level</h3>
           <p>Expand and collapse the WBS or outline, or jump straight to a level, with each level in its own
             colour.</p>
-        </div>
-        <div class="card">
+        </article>
+        <article>
           <h3>Baselines and columns</h3>
           <p>Baseline bars and variance, resources, calendars and constraints. Choose and resize the columns you
             want.</p>
-        </div>
-        <div class="card">
+        </article>
+        <article>
           <h3>Fast with big schedules</h3>
           <p>Smooth with schedules of 50,000 activities. Light and dark mode.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec band" id="formats">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Supported files</p>
+        <h2>Opens the schedules you're sent</h2>
+        <p>No P6 or Project installation needed. GanttScope reads the files itself, and never changes them.</p>
+      </div>
+      <div class="formats">
+        <div class="p6">
+          <svg viewBox="0 0 52 62" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 1.5h31l15 15v44H3z" fill="#fff"/><path d="M34 1.5v15h15"/><path d="M10 12h12M15 19h14" stroke-width="3" opacity="0.55"/><rect x="0" y="29" width="40" height="17" fill="currentColor" stroke="none"/><text x="20" y="41.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" stroke="none" style="fill: var(--paper)">XER</text><path d="M26 53h14" stroke-width="3" opacity="0.55"/></svg>
+          <div><b>Primavera P6 .xer</b><span>The standard P6 export</span></div>
+        </div>
+        <div class="p6">
+          <svg viewBox="0 0 52 62" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 1.5h31l15 15v44H3z" fill="#fff"/><path d="M34 1.5v15h15"/><path d="M10 12h12M15 19h14" stroke-width="3" opacity="0.55"/><rect x="0" y="29" width="40" height="17" fill="currentColor" stroke="none"/><text x="20" y="41.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" stroke="none" style="fill: var(--paper)">XML</text><path d="M26 53h14" stroke-width="3" opacity="0.55"/></svg>
+          <div><b>P6 XML</b><span>Primavera P6 XML exports</span></div>
+        </div>
+        <div class="msp">
+          <svg viewBox="0 0 52 62" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 1.5h31l15 15v44H3z" fill="#fff"/><path d="M34 1.5v15h15"/><path d="M10 12h12M15 19h14" stroke-width="3" opacity="0.55"/><rect x="0" y="29" width="40" height="17" fill="currentColor" stroke="none"/><text x="20" y="41.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" stroke="none" style="fill: var(--paper)">MPP</text><path d="M26 53h14" stroke-width="3" opacity="0.55"/></svg>
+          <div><b>Microsoft Project .mpp</b><span>Project 98 through Project 2019 and Microsoft 365</span></div>
+        </div>
+        <div class="msp">
+          <svg viewBox="0 0 52 62" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 1.5h31l15 15v44H3z" fill="#fff"/><path d="M34 1.5v15h15"/><path d="M10 12h12M15 19h14" stroke-width="3" opacity="0.55"/><rect x="0" y="29" width="40" height="17" fill="currentColor" stroke="none"/><text x="20" y="41.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" stroke="none" style="fill: var(--paper)">XML</text><path d="M26 53h14" stroke-width="3" opacity="0.55"/></svg>
+          <div><b>Project XML</b><span>Microsoft Project XML files</span></div>
         </div>
       </div>
     </div>
   </section>
 
-  <section>
-    <div class="wrap split">
-      <div>
-        <h2>See the whole programme, then zoom in</h2>
-        <p class="muted">Collapse to phases and areas for the big picture, and open any branch for the detail.
-          The overview names the longest path, where it starts and where it ends.</p>
-        <ul class="ticks">
-          <li>Critical activities as the file defines them</li>
-          <li>Longest path for P6 schedules</li>
-          <li>Data date or status date line</li>
-        </ul>
-      </div>
-      <div class="shot">
-        <img src="/assets/img/p6-outline.png" width="1440" height="900" loading="lazy"
-             alt="A P6 schedule collapsed to its phases and areas, with summary bars and the schedule overview">
-      </div>
-    </div>
-  </section>
-
-  <section class="soft">
-    <div class="wrap split flip">
-      <div>
-        <h2>Microsoft Project files too</h2>
-        <p class="muted">.mpp files from Project 98 through Project 2019 and Microsoft 365, and Project XML, in
-          Project's own terms, with baselines and finish variance.</p>
-        <ul class="ticks">
-          <li>Dark mode for long sessions</li>
-          <li>Task details with predecessors and successors</li>
-          <li>Baseline start, finish and variance</li>
-        </ul>
-      </div>
-      <div class="shot dark">
-        <img src="/assets/img/project-dark.png" width="1440" height="900" loading="lazy"
-             alt="A Microsoft Project schedule in dark mode, with baseline bars and task details">
-      </div>
-    </div>
-  </section>
-
-  <section id="print">
-    <div class="wrap split">
-      <div>
-        <h2>Print and PDF that look right</h2>
-        <p class="muted">Vector PDFs and prints built for paper, from letter size to wall plots.</p>
-        <ul class="ticks">
-          <li>Letter, Tabloid, ARCH C–E and A4–A0, landscape or portrait</li>
-          <li>Timeline fitted to the page, headers repeated on every page</li>
-          <li>Title block, legend and page numbers</li>
-          <li>A whole schedule on one sheet for wall plots</li>
-          <li>Live preview before you print</li>
-        </ul>
-        <p class="small muted">Free to try: printed and saved pages carry a small watermark until you unlock.</p>
-      </div>
-      <div class="shot">
-        <img src="/assets/img/print.png" width="1180" height="820" loading="lazy"
-             alt="The Print and PDF window with paper size, orientation and a live preview of the first page">
-      </div>
-    </div>
-  </section>
-
-  <section class="soft privacy-band">
+  <section class="sec" id="features">
     <div class="wrap">
-      <div class="section-head">
+      <div class="row">
+        <figure class="shot">
+          <img src="/assets/img/p6-outline.png" width="1440" height="900" loading="lazy"
+               alt="A P6 schedule collapsed to its phases and areas, with summary bars and the schedule overview">
+          <figcaption>A P6 schedule collapsed to its phases and areas, with the schedule overview below.</figcaption>
+        </figure>
+        <div class="text">
+          <p class="eyebrow">See the big picture</p>
+          <h2>See the whole programme, then zoom in</h2>
+          <p>Collapse to phases and areas for the big picture, and open any branch for the detail. The overview
+            names the longest path, where it starts and where it ends.</p>
+          <ul class="checks">
+            <li>Critical activities as the file defines them</li>
+            <li>Longest path for P6 schedules</li>
+            <li>Data date or status date line</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="row flip">
+        <figure class="shot">
+          <img src="/assets/img/project-dark.png" width="1440" height="900" loading="lazy"
+               alt="A Microsoft Project schedule in dark mode, with baseline bars and task details">
+          <figcaption>A Microsoft Project schedule in dark mode, with baseline bars.</figcaption>
+        </figure>
+        <div class="text">
+          <p class="eyebrow">Microsoft Project</p>
+          <h2>Project files too, in Project's own terms</h2>
+          <p>.mpp files from Project 98 through Project 2019 and Microsoft 365, and Project XML, with baselines and
+            finish variance.</p>
+          <ul class="checks">
+            <li>Task details with predecessors and successors</li>
+            <li>Baseline start, finish and variance</li>
+            <li>Dark mode for long sessions</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec band" id="print">
+    <div class="wrap">
+      <div class="row">
+        <figure class="shot">
+          <img src="/assets/img/print.png" width="1180" height="820" loading="lazy"
+               alt="The Print and PDF window with paper size, orientation and a live preview of the first page">
+          <figcaption>The Print and PDF window, with a live preview of each page.</figcaption>
+        </figure>
+        <div class="text">
+          <p class="eyebrow">Print &amp; PDF</p>
+          <h2>Prints that look right, up to wall plots</h2>
+          <p>Vector PDFs with the timeline fitted to the page, headers repeated on every page, a title block,
+            legend and page numbers. Or put a whole schedule on one sheet.</p>
+          <table class="sheets">
+            <thead><tr><th colspan="2">US and ARCH</th><th colspan="2">ISO</th></tr></thead>
+            <tbody>
+              <tr><td>Letter</td><td>8.5 × 11 in</td><td>A4</td><td>210 × 297 mm</td></tr>
+              <tr><td>Tabloid</td><td>11 × 17 in</td><td>A3</td><td>297 × 420 mm</td></tr>
+              <tr><td>ARCH C</td><td>18 × 24 in</td><td>A2</td><td>420 × 594 mm</td></tr>
+              <tr><td>ARCH D</td><td>24 × 36 in</td><td>A1</td><td>594 × 841 mm</td></tr>
+              <tr><td>ARCH E</td><td>36 × 48 in</td><td>A0</td><td>841 × 1189 mm</td></tr>
+            </tbody>
+          </table>
+          <p class="note">Landscape or portrait, with a live preview before you print. Free to try: printed and saved
+            pages carry a small watermark until you unlock.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="privacy">
+    <div class="wrap privacy">
+      <div class="sec-head">
+        <p class="eyebrow">Privacy</p>
         <h2>Your schedules stay on your PC</h2>
         <p>Schedules are often confidential. GanttScope never sends them anywhere.</p>
+        <p style="margin-top: 20px"><a class="arrow-link" href="/privacy/">Read the privacy policy</a></p>
       </div>
-      <div class="grid">
-        <div class="card"><h3>No uploads</h3><p>Files are read on your computer and the app works offline.</p></div>
-        <div class="card"><h3>No account</h3><p>Nothing to sign up for. Open a file and read it.</p></div>
-        <div class="card"><h3>No telemetry</h3><p>No analytics or tracking in the app, or on this website.</p></div>
+      <div class="facts">
+        <div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18.5h10.5a4 4 0 00.4-7.98A6 6 0 006.3 9.3 4.6 4.6 0 007 18.5z"/><path d="M3 3l18 18"/></svg>
+          <div><h3>No uploads</h3><p>Files are read on your computer and the app works offline.</p></div>
+        </div>
+        <div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.2 3.6-6.5 8-6.5s8 2.3 8 6.5"/></svg>
+          <div><h3>No account</h3><p>Nothing to sign up for. Open a file and read it.</p></div>
+        </div>
+        <div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path d="M3 3l18 18"/></svg>
+          <div><h3>No telemetry</h3><p>No analytics or tracking in the app, or on this website.</p></div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="pricing">
+  <section class="sec band" id="pricing">
     <div class="wrap">
-      <div class="section-head">
-        <h2>Simple pricing. No subscription.</h2>
-        <p>View as much as you like for free. Pay once if you need clean prints and PDFs.</p>
+      <div class="sec-head center">
+        <p class="eyebrow">Viewer or unlock</p>
+        <h2>Free to view. Pay once for clean prints.</h2>
+        <p>No subscription. View as much as you like, and buy the unlock only if you need prints and PDFs without
+          the watermark.</p>
       </div>
-      <div class="plans">
-        <div class="plan">
-          <h3>Viewer</h3>
-          <div class="price">Free</div>
-          <div class="when">Forever</div>
-          <ul class="ticks">
-            <li>Open .xer, P6 XML, .mpp and Project XML</li>
-            <li>Every view, filter and column</li>
-            <li>Print and PDF with a watermark</li>
-          </ul>
-        </div>
-        <div class="plan paid">
-          <h3>Print &amp; PDF unlock</h3>
-          <div class="price">US$29.99 <span>one-time</span></div>
-          <div class="when">Pay once, keep it</div>
-          <ul class="ticks">
-            <li>Everything in the free viewer</li>
-            <li>Prints and PDFs without the watermark</li>
-            <li>On your Windows PCs signed in with the same Microsoft account</li>
-          </ul>
-        </div>
+      <div class="compare-wrap">
+        <table class="compare">
+          <thead>
+            <tr>
+              <th scope="col">What you get</th>
+              <th scope="col"><span class="plan">Viewer</span><span class="price">Free</span><span class="per">Forever</span></th>
+              <th scope="col"><span class="plan">Print &amp; PDF unlock</span><span class="price">US$29.99</span><span class="per">One-time. Pay once, keep it.</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Open .xer, P6 XML, .mpp and Project XML</th><td><span class="tick" role="img" aria-label="Included"></span></td><td><span class="tick" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Every view, filter and column</th><td><span class="tick" role="img" aria-label="Included"></span></td><td><span class="tick" role="img" aria-label="Included"></span></td></tr>
+            <tr><th scope="row">Print and PDF</th><td><span class="not">With a watermark</span></td><td><span class="tick" role="img" aria-label="Included"></span><span class="cell-note">No watermark</span></td></tr>
+            <tr><th scope="row">Clean prints on your other Windows PCs</th><td><span class="not">Not included</span></td><td><span class="tick" role="img" aria-label="Included"></span><span class="cell-note">Same Microsoft account</span></td></tr>
+          </tbody>
+          <tfoot>
+            <tr><th scope="row">How to get it</th><td>From the Microsoft Store</td><td>Inside the app</td></tr>
+          </tfoot>
+        </table>
       </div>
-      <p class="pay-note">Bought inside the app through the Microsoft Store. You pay Microsoft with the payment methods it
-        offers in your country, and Microsoft handles receipts, tax and refunds. The Store shows the price in your
-        local currency.</p>
+      <p class="pay-note">The unlock is bought through the Microsoft Store. You pay Microsoft with the payment methods it
+        offers in your country, and Microsoft handles receipts, tax and refunds. The Store shows the price in your local
+        currency.</p>
     </div>
   </section>
 
-  <section class="soft">
+  <section class="sec tint" id="download">
     <div class="wrap">
-      <div class="section-head"><h2>Questions</h2></div>
+      <div class="sec-head">
+        <p class="eyebrow">Get GanttScope</p>
+        <h2>Read your next schedule in GanttScope</h2>
+        <p>Coming soon to the Microsoft Store for Windows, with a Mac version to follow.</p>
+      </div>
+      <div class="platforms">
+        <div class="platform">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3.5" width="20" height="13.5" rx="1.5"/><path d="M8 21h8M12 17v4"/></svg>
+          <h3>GanttScope for Windows</h3>
+          <p>For Windows 10 (version 1809 or later) and Windows 11. Free in the Microsoft Store; the Print &amp; PDF
+            unlock is bought inside the app.</p>
+          <!-- When the app is live in the Microsoft Store, replace this with the Store link (see README.md). -->
+          <span class="button" aria-disabled="true">Coming soon to the Microsoft Store</span>
+        </div>
+        <div class="platform">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="11" rx="1.5"/><path d="M2 19h20l-1.5-4h-17z"/></svg>
+          <h3>GanttScope for Mac</h3>
+          <p>The Mac version is in preparation and will be announced here.</p>
+          <span class="button" aria-disabled="true">Mac: coming soon</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec band" id="faq">
+    <div class="wrap faq-grid">
+      <div>
+        <p class="eyebrow">FAQ</p>
+        <h2>Questions</h2>
+        <p class="muted">Something else? Email <a href="mailto:support@ganttscope.com">support@ganttscope.com</a>.</p>
+      </div>
       <div class="faq">
         <details>
           <summary>Do I need Primavera P6 or Microsoft Project installed?</summary>
@@ -269,11 +381,34 @@
 
 <footer>
   <div class="wrap">
-    <img src="/assets/img/ganttscope-icon.svg" alt="" width="30" height="30">
-    <div class="links">
-      <a href="/support/">Support</a>
-      <a href="/privacy/">Privacy</a>
-      <a href="mailto:support@ganttscope.com">support@ganttscope.com</a>
+    <div class="foot">
+      <div class="brand">
+        <img src="/assets/img/ganttscope-lockup-light.svg" alt="GanttScope Schedule Viewer" width="172" height="34">
+        <p>A fast, private viewer for Primavera P6 and Microsoft Project schedules.</p>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <ul>
+          <li><a href="/#features">Features</a></li>
+          <li><a href="/#print">Print &amp; PDF</a></li>
+          <li><a href="/#pricing">Pricing</a></li>
+          <li><a href="/#download">Get GanttScope</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Help</h2>
+        <ul>
+          <li><a href="/support/">Support</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+          <li><a href="mailto:support@ganttscope.com">support@ganttscope.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="/privacy/">Privacy policy</a></li>
+        </ul>
+      </div>
     </div>
     <p class="legal">© 2026 GanttScope. Primavera and Oracle are trademarks of Oracle and/or its affiliates.
       Microsoft and Microsoft Project are trademarks of the Microsoft group of companies. GanttScope is independent and
@@ -281,5 +416,21 @@
   </div>
 </footer>
 
+<script>
+  // Underline the header link for the section on screen. Runs locally; loads nothing.
+  (function () {
+    if (!('IntersectionObserver' in window)) return;
+    var links = Array.prototype.slice.call(document.querySelectorAll('.top nav a[href^="/#"]'));
+    var byId = {};
+    links.forEach(function (a) { byId[a.getAttribute('href').slice(2)] = a; });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        links.forEach(function (a) { a.classList.toggle('active', a === byId[e.target.id]); });
+      });
+    }, { rootMargin: '-130px 0px -55% 0px' });
+    Object.keys(byId).forEach(function (id) { var el = document.getElementById(id); if (el) io.observe(el); });
+  })();
+</script>
 </body>
 </html>

@@ -9,7 +9,8 @@
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/assets/img/ganttscope-icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <meta name="theme-color" content="#2f6bea">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
   <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
@@ -17,18 +18,17 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/" aria-label="GanttScope Schedule Viewer, home">
-      <picture>
-        <source srcset="/assets/img/ganttscope-lockup-dark.svg" media="(prefers-color-scheme: dark)">
-        <img src="/assets/img/ganttscope-lockup-light.svg" alt="GanttScope Schedule Viewer" width="202" height="40">
-      </picture>
+      <img src="/assets/img/ganttscope-lockup-light.svg" alt="GanttScope Schedule Viewer" width="172" height="34">
     </a>
-    <nav>
+    <nav aria-label="Site">
+      <a href="/#overview">Overview</a>
       <a href="/#features">Features</a>
       <a href="/#print">Print &amp; PDF</a>
       <a href="/#pricing">Pricing</a>
+      <a href="/#faq">FAQ</a>
       <a href="/support/">Support</a>
-      <a class="button small" href="/#get">Get GanttScope</a>
     </nav>
+    <div class="cta"><a class="button small" href="/#download">Get GanttScope</a></div>
   </div>
 </header>
 
@@ -39,11 +39,34 @@
 
 <footer>
   <div class="wrap">
-    <img src="/assets/img/ganttscope-icon.svg" alt="" width="30" height="30">
-    <div class="links">
-      <a href="/support/">Support</a>
-      <a href="/privacy/">Privacy</a>
-      <a href="mailto:support@ganttscope.com">support@ganttscope.com</a>
+    <div class="foot">
+      <div class="brand">
+        <img src="/assets/img/ganttscope-lockup-light.svg" alt="GanttScope Schedule Viewer" width="172" height="34">
+        <p>A fast, private viewer for Primavera P6 and Microsoft Project schedules.</p>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <ul>
+          <li><a href="/#features">Features</a></li>
+          <li><a href="/#print">Print &amp; PDF</a></li>
+          <li><a href="/#pricing">Pricing</a></li>
+          <li><a href="/#download">Get GanttScope</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Help</h2>
+        <ul>
+          <li><a href="/support/">Support</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+          <li><a href="mailto:support@ganttscope.com">support@ganttscope.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="/privacy/">Privacy policy</a></li>
+        </ul>
+      </div>
     </div>
     <p class="legal">© 2026 GanttScope. Primavera and Oracle are trademarks of Oracle and/or its affiliates.
       Microsoft and Microsoft Project are trademarks of the Microsoft group of companies. GanttScope is independent and

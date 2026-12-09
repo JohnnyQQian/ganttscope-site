@@ -16,12 +16,13 @@ and has no cookies or analytics; keep it that way, or update the privacy policy.
 
 ## When the app is live in the Microsoft Store
 
-In `index.html`, replace the line
+In `index.html`, the line
 
 ```html
 <span class="button" aria-disabled="true">Coming soon to the Microsoft Store</span>
 ```
 
+appears twice (in the hero and in the "Get GanttScope" section, each under a comment pointing here). Replace both
 with a link to the listing, using the Store ID from Partner Center (Product identity, a 12-character ID such as
 `9NXXXXXXXXXX`):
 
@@ -29,7 +30,10 @@ with a link to the listing, using the Store ID from Partner Center (Product iden
 <a class="button" href="https://apps.microsoft.com/detail/9NXXXXXXXXXX">Get it from the Microsoft Store</a>
 ```
 
-The same goes for the Mac button once the Mac version ships.
+The same goes for the "Mac: coming soon" button in the "Get GanttScope" section once the Mac version ships.
+
+The small script at the end of `index.html` underlines the header link for the section on screen.
+It runs in the page and loads nothing.
 
 ## Domain
 
