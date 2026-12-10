@@ -170,8 +170,13 @@ p { margin: 0 0 1em; }
 .cascade img.front { position: absolute; top: 0; left: 0; z-index: 1; }
 .cascade img.back { margin: 17.6% 0 0 auto; }
 .cascade figcaption { margin-top: 14px; font-size: 0.86rem; color: var(--muted); }
+/* Print: landscape behind on the right, portrait in front lower left, over the settings panel. */
+.cascade.print-cascade img.back { width: 86%; margin: 0 0 13.5% auto; }
+.cascade.print-cascade img.front { width: 56%; margin-top: 22%; }
 @media (max-width: 760px) {
-  .cascade img { width: 100%; }
+  .cascade img, .cascade.print-cascade img.front { width: 100%; }
+  .cascade.print-cascade img.front { margin-top: 0; }
+  .cascade.print-cascade img.back { margin-bottom: 0; }
   .cascade img.front { position: static; }
   .cascade img.back { margin-top: 14px; }
 }
