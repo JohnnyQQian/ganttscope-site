@@ -295,7 +295,13 @@ footer .legal { font-size: 0.8rem; line-height: 1.55; color: var(--muted); margi
 .compare.plans th[scope="row"] { width: 34%; }
 .compare.plans thead th.featured { background: var(--tint); box-shadow: inset 0 4px 0 var(--blue); }
 /* Plan names and prices line up: headers start at the top, and the Viewer column keeps an empty badge line. */
-.compare.plans thead th:not(:first-child) { vertical-align: top; }
+.compare.plans thead th:not(:first-child), .compare.plans thead tr + tr th { vertical-align: top; }
+/* The top header row names the versions: Viewer, and Viewer Plus over its three ways to pay. */
+.compare.plans thead tr.versions th { padding-top: 18px; padding-bottom: 14px; font-size: 1.05rem; }
+.compare.plans thead tr.versions th[scope="col"] { vertical-align: bottom; padding-bottom: 22px; }
+.compare.plans thead tr.versions th[colspan] { color: var(--blue); border-bottom: 2px solid var(--blue); }
+.compare.plans thead tr + tr th { padding-top: 16px; }
+.compare.plans thead tr + tr th:first-child { text-align: center; font-weight: 400; }
 .compare.plans thead th.featured .price { color: var(--blue); }
 .compare.plans tbody td.featured { background: #f7faff; }
 .compare.plans .badge { display: inline-block; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--blue); margin-bottom: 4px; }
