@@ -103,6 +103,8 @@ p { margin: 0 0 1em; }
 /* Hero */
 .hero { background: linear-gradient(180deg, var(--tint) 0%, #f5f8ff 100%); overflow-x: clip; padding: 72px 0 0; }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 11fr) minmax(0, 13fr); gap: 64px; align-items: center; }
+/* The logo and name above the headline: the same lockup as the header, larger. */
+.hero-lockup { display: block; width: auto; height: 56px; margin-bottom: 30px; }
 .badge { display: flex; align-items: center; gap: 14px; margin-bottom: 30px; }
 .badge img { width: 48px; height: 48px; }
 .badge b { display: block; font-size: 1.15rem; font-weight: 600; line-height: 1.2; }
